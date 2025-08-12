@@ -1,0 +1,11 @@
+Welcome to SSH work... account# Personal GitHub account
+#Host github.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_personal
+
+# Work GitHub account
+Host github1.com
+  HostName github.com
+  User git
+  IdentityFile ~/.ssh/id_work
